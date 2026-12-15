@@ -248,5 +248,5 @@ hr {
         background-position: center 4vw;
     }
 }
-body{background-image:url('Meta_AI_AQMBn7Sk7WrYEIceyNhO-FkJ6Sc5ZI3ze1wrbes54gsv1ag7fnlSOuyYXFuo5I8F0FqGjYD7pSivtcZYo45-u2AT_20261214_230624.jpg') !important;background-size:cover !important;background-position:center !important;background-repeat:no-repeat !important;background-attachment:fixed !important;}
+body{background-image:url('Meta_AI_AQMBn7Sk7WrYEIceyNhO-FkJ6Sc5ZI3ze1wrbes54gsv1ag7fnlSOuyYXFuo5I8F0FqGjYD7pSivtcZYo45-u2AT_20261214_230624.jpg') !important;background-size:100% 100% !important;background-position:center !important;background-repeat:no-repeat !important;background-attachment:fixed !important;}
 body::before,body::after{display:none !important;background:none !important;}
