@@ -250,3 +250,10 @@ hr {
 }
 body{background-image:url('Meta_AI_AQMBn7Sk7WrYEIceyNhO-FkJ6Sc5ZI3ze1wrbes54gsv1ag7fnlSOuyYXFuo5I8F0FqGjYD7pSivtcZYo45-u2AT_20261214_230624.jpg') !important;background-size:contain !important;background-position:center top !important;background-repeat:no-repeat !important;background-color:#000 !important;background-attachment:fixed !important;}
 body::before,body::after{display:none !important;background:none !important;}
+html, body {
+    background-image: url('Meta_AI_bg_full_maintenance_20261218_184306.jpg') !important;
+    background-size: 100% 100% !important;
+    background-position: center center !important;
+    background-repeat: no-repeat !important;
+    background-color: #080809 !important;
+}
